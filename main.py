@@ -1,25 +1,26 @@
-"""Coco Mademoiselle-inspired DIY perfume recipe (make.fun entry).
+"""Coco Mademoiselle-inspired DIY perfume recipe, v2 (make.fun entry).
 
 Writes one short beginner recipe to /output/entry.txt, built from the
 public notes: Sicilian orange and bergamot on top; May rose, jasmine
 and lychee in the heart; patchouli, vetiver, vanilla and white musk
-at the base. 60 drops (about 3 ml) of ordinary essential/fragrance
-oils in 27 ml perfumer's alcohol makes a 30 ml, 10% spray in one
-afternoon, with no lab gear and no long maceration. The fresh idea:
-half the citrus goes in last, next day, so the opening stays bright.
+at the base. V2 drops v1's alcohol spray and next-day citrus split:
+a 10 ml rollerball in fractionated coconut oil, 20 drops total,
+ready to wear in 10 minutes with no maceration, plus fix-it drops
+so a beginner can tune the result instead of starting over.
 """
 
 import os
 from pathlib import Path
 
-ENTRY = """MADEMOISELLE AT HOME — 30 ml spray (10%), one afternoon
-You need: 30 ml glass spray bottle, dropper, perfumer's alcohol (or 190-proof vodka), and these craft/pharmacy oils.
-1) BASE first: vanilla oil 9 drops, white musk fragrance oil 9, patchouli 7, vetiver 3.
-2) HEART: May rose 7, jasmine 7, lychee fragrance oil 4 — lychee bridges citrus to flowers.
-3) TOP, half now: Sicilian orange 4, bergamot (FCF) 3. Swirl 10 seconds.
-4) Add 27 ml alcohol (60 drops ≈ 3 ml + 27 = 30 ml). Cap, shake gently, rest overnight in a dark cupboard — no long maceration.
-5) Next day add the other citrus half (orange 4, bergamot 3), shake, wear 2 sprays on wrists/neck: bright citrus, rose-jasmine heart, warm patchouli-vanilla-musk dry-down.
-Patch-test first; FCF bergamot for sun; keep from flames."""
+ENTRY = """MADEMOISELLE ROLLER - 10 ml, ready in 10 minutes
+No alcohol, no waiting: a pocket rollerball in the spirit of Coco Mademoiselle.
+You need: 10 ml roller bottle, fractionated coconut (or jojoba) oil, and craft-store cosmetic-grade oils below.
+1) Half-fill the bottle with carrier oil (about 1 teaspoon).
+2) BASE: patchouli 2 drops, vetiver 1, vanilla 2, white musk 2.
+3) HEART: May rose 3, jasmine 3, lychee 1.
+4) TOP: Sicilian orange 4, bergamot (FCF) 2 (20 drops total).
+5) Top up with carrier to the shoulder, press the roller ball in, roll between palms 30 seconds. Dab on wrists/neck: orange-bergamot, rose-jasmine-lychee heart, patchouli-vetiver-vanilla-musk dry-down.
+Fix-it drops: too sharp +1 vanilla; too sweet +1 bergamot; fades fast +1 white musk. Patch-test first."""
 
 assert 1 <= len(ENTRY) <= 800, f"entry must be 1-800 chars, got {len(ENTRY)}"
 
